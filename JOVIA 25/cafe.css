@@ -1,0 +1,171 @@
+/* GLOBAL STYLES */
+body {
+margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: gray ;
+color: #000000;
+}
+h1, h2, h3 {
+    color: rgb(105, 77, 0);
+}
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+.image-center{
+    text-align: center;
+}
+.mug cafe-image{
+    display: block;
+    margin: 0 auto;
+    
+    width: 800px;
+    
+    height: auto;
+    
+}
+ /*NAVIGATION BAR*/
+ nav{
+    background-color: rgb(165, 175, 126);
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ nav h2{
+    color: rgb(255, 255, 255);
+    margin: 0;
+ }
+ nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+ }
+ nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+ }
+ nav ul a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+ }
+ nav ul li{
+    margin-left: 20px;
+ }
+ nav ul li a:hover{
+    text-decoration: underline;
+ }
+ /*HEADER BANNERS*/
+ .header{
+    background-color: rgb(70, 43, 226);
+    padding: 70px 20px;
+    text-align: center;
+    color: #ffffff;
+ }
+ .header h1{
+    margin: 0;
+    font-size: 45px;
+    color: #ffffff;
+ }
+ .header p{
+    color: #ffffff;
+ }
+ /*PAGE CONTAINERS*/
+ .container{
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgb(245, 245, 245);
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+ }
+ /*BUTTONS*/
+ button, .btn{
+    background-color: cornflowerblue;
+    padding: 12px 20px;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+ }
+ button:hover, .btn:hover{
+    background-color: bisque;
+ }
+ /*GRID SECTIONS (services, mission/vission)*/
+ .grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+ }
+ .card{
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+ }
+ .card h3{
+    margin-top: 0;
+    color: chartreuse;
+ }
+ /*CONTACT FORM*/
+ form{
+    display: grid;
+    gap: 15px;
+ }
+ input, textarea{
+    padding: 12px;
+    width: 100%;
+    border: 1px snow;
+    font-size: 16px;
+    background-color: aquamarine;
+
+ }
+ textarea{
+    height: 120px;
+    resize: vertical;
+ }
+ /*FOOTER*/
+ footer{
+    background-color: blue;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: white;
+ }
+ /*RESPONSIVE (Mobile)*/
+ @media(max-width:700px){
+    nav{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-direction: column;
+        padding: 10px 0;
+    }
+    nav ul li{
+        margin: 10px 0;
+    }
+    .header{
+        padding: 50px 20px;
+    }
+    .header h1{
+        font-size: 32px;
+    }
+ }
+ 
+p{
+   color: #000000;
+}
+
+
+
+
+
+
+
